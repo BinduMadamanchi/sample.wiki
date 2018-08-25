@@ -1,4 +1,4 @@
-**NAME **  : Naga Bindu Madamanchi
+**NAME**  : Naga Bindu Madamanchi
 
 **CLASS ID**   : 32
 
@@ -13,7 +13,7 @@
       * Ionic 
       * Node and NPM 
 
-Please find attached the screenshots for your reference:
+Please find below the screenshots for softwares that i installed:
 
 1) GitHub desktop and Gitshell :
 
@@ -48,7 +48,7 @@ https://github.com/BinduMadamanchi/sample/blob/master/Brackets%20Installed.PNG?r
 
 https://github.com/BinduMadamanchi/sample/blob/master/Ionic%20Installation.PNG?raw=true
 
-8) Node and NPM :+1: 
+8) Node and NPM :
 
 https://github.com/BinduMadamanchi/sample/blob/master/Node%20js.PNG?raw=true
 
