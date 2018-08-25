@@ -60,6 +60,11 @@ WebStorm Activation:
 * CS5551 Tutorial
 
 
+Partner Link:
+ 
+https://github.com/bhargavi1411/cs551_team_icp/wiki
+
+
 
 
 
