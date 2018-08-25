@@ -13,7 +13,7 @@
       * Ionic 
       * Node and NPM 
 
-Please find below the screenshots for softwares that i installed:
+Please find below the screenshots for softwares that i have installed:
 
 1) GitHub desktop and Gitshell :
 
@@ -34,6 +34,7 @@ As my system is of 32 bit, i am unable to proceed with GitHub desktop and hence 
 
 WebStorm Activation:
 ![](https://github.com/BinduMadamanchi/sample/blob/master/WebStorm%20Activation.PNG?raw=true)
+
 ![](https://github.com/BinduMadamanchi/sample/blob/master/Webstorm%20Installed.PNG?raw=true)
 
 5) Android studio :
