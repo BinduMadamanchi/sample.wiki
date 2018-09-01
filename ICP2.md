@@ -4,7 +4,7 @@
 
 ## **AIM** : To develop a single page application where it takes a state code and city name as inputs to predict the temperatures for next five hours.
 
-Description about this project:
+## **Description about this project:**
 
 This project takes State Code and City Name as inputs. we have used API's for getting the temperatures automatically based on inputs provided and predict the temperatures for next 5 hours.
 Here, this single page application is developed using HTML, CSS, Java Script(for front end development).
