@@ -51,6 +51,10 @@ https://jsfiddle.net/meghanagabhushan/t0fn3a6h/
 
 And Tutorial 2 explained from class
 
+## **Partner's Link:**
+
+https://github.com/bhargavi1411/cs551_team_icp/wiki/ICP-2
+
 
 
 
