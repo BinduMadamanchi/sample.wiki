@@ -8,7 +8,15 @@
 
 **Code Snippets:**
 
+![](https://github.com/BinduMadamanchi/ICP3/blob/master/bin1.PNG?raw=true)
+
+![](https://github.com/BinduMadamanchi/ICP3/blob/master/bin2.PNG?raw=true)
+
 **Output Screenshots:**
+
+![](https://github.com/BinduMadamanchi/ICP3/blob/master/bou1.PNG?raw=true)
+
+![](https://github.com/BinduMadamanchi/ICP3/blob/master/bou2.PNG?raw=true)
 
 YouTube
 
